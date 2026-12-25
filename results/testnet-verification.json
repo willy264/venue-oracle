@@ -4,7 +4,7 @@
   "verifications": [
     {
       "pairId": "polymarket:0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
-      "txDigest": "5EKiQSkmsAqX7zcHhWMTUcG9TM55US5W8w85m62ivamz",
+      "txDigest": "GqiRLDa81eivnj1vD9v12xfUTWtG1Amd8Cc9s4wGYH1R",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -14,6 +14,18 @@
           "oneofKind": "structValue",
           "structValue": {
             "fields": {
+              "ts_ms": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "1798235369279"
+                }
+              },
+              "digest": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "O+QRTijO/dJYmqmmzX09QBMIqZIBd6YjjdgIZp8wWfs="
+                }
+              },
               "reference": {
                 "kind": {
                   "oneofKind": "stringValue",
@@ -23,35 +35,23 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
-                }
-              },
-              "ts_ms": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "1798217153830"
-                }
-              },
-              "digest": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "gredanHXBzi5HP1DR3uVd7tYLaNFZZrY9oY3a75s+cM="
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992899",
+      "checkpoint": "422071876",
       "timestamp": {
-        "seconds": "1798217153",
-        "nanos": 830000000
+        "seconds": "1798235369",
+        "nanos": 279000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
-      "txDigest": "FNvCNSg3EaSkUrZPcvbZb3q6HBVysNNy9fj83pA39Ewz",
+      "txDigest": "6hsp7x6QwxqgqdRUhyaWGQifabzMB1bzvAh9zEj2BGSf",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -61,10 +61,16 @@
           "oneofKind": "structValue",
           "structValue": {
             "fields": {
+              "ts_ms": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "1798235370416"
+                }
+              },
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "+m4JmlQ7yhBdoxNF7dZDbPwtsI0rwo+z8TN34nvjpIs="
+                  "stringValue": "9gjs2Wk9kNGzySpSgdyB5QZuSukYXQmog6GVb2nUKWA="
                 }
               },
               "reference": {
@@ -76,29 +82,23 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
-                }
-              },
-              "ts_ms": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "1798217154663"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992903",
+      "checkpoint": "422071881",
       "timestamp": {
-        "seconds": "1798217154",
-        "nanos": 855000000
+        "seconds": "1798235370",
+        "nanos": 416000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
-      "txDigest": "4PjqHTpj1ymr78vVJM4YpQXRRtg9a5fjAHPT1yBTUSHo",
+      "txDigest": "4tegryKGVDWp5R8CcEz7TySbwj2rt3aCcouP4yxtVeAw",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -111,7 +111,7 @@
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "BsWkW6Ghdcf+cqmhvC4eiahOrjBcBnkYlmbSnYCvOgg="
+                  "stringValue": "ox5SgPyQQzizdWDfo8+bJcF3DOqalkwEavD9msJtU6k="
                 }
               },
               "reference": {
@@ -123,29 +123,29 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217155713"
+                  "stringValue": "1798235371538"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992907",
+      "checkpoint": "422071886",
       "timestamp": {
-        "seconds": "1798217155",
-        "nanos": 785000000
+        "seconds": "1798235371",
+        "nanos": 608000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
-      "txDigest": "ChhJN9UkJP1P1k7k9xeH7dEHq8gdY5P7t5NfYz3ywPNy",
+      "txDigest": "7ZbZ1kKkXTxnBpngKPLvgU15tWjrznUNnhxbhwYUThue",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -155,12 +155,6 @@
           "oneofKind": "structValue",
           "structValue": {
             "fields": {
-              "digest": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "Z/bzb8ytk5bQn8AK4Gkrm4Q8rgL8mbKGZZTjas2bwRQ="
-                }
-              },
               "reference": {
                 "kind": {
                   "oneofKind": "stringValue",
@@ -170,29 +164,35 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217156568"
+                  "stringValue": "1798235372912"
+                }
+              },
+              "digest": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "r/434eIBQV94u1wnAjPOxX9OZKPXpMXRg9K2ZSo1eYM="
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992911",
+      "checkpoint": "422071893",
       "timestamp": {
-        "seconds": "1798217156",
-        "nanos": 775000000
+        "seconds": "1798235373",
+        "nanos": 109000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
-      "txDigest": "DJRzeRQQuHW2RWhoMvCnZVZf2w7Xox4DEbdSuUm1rDPZ",
+      "txDigest": "856oF3RxcCPnuChbzGuzZAQBNSHHnzxGoixsnFL7Hpkx",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -205,7 +205,7 @@
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "eJb940iS/StwIHbP73Ex1XNwAJ7KDALuCtR0UIqSC0o="
+                  "stringValue": "UTZjwMNRKcbXzkylqnKVguMmfeKt3lTQeN/elYgQwgA="
                 }
               },
               "reference": {
@@ -217,29 +217,29 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217157574"
+                  "stringValue": "1798235374474"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992915",
+      "checkpoint": "422071898",
       "timestamp": {
-        "seconds": "1798217157",
-        "nanos": 765000000
+        "seconds": "1798235374",
+        "nanos": 474000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
-      "txDigest": "CrTSMDUzGx2N36u2suL7fi9RptfGcS2QcJWAhBAKREgh",
+      "txDigest": "9VsU58RKqmNK64GdDRVsJ881UEymhuwdPdbdwkap9ZJA",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -252,7 +252,7 @@
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "r0iycDI3WBBdRtoO+m+jtU+Sp9S6EyAuRejeeBHpK28="
+                  "stringValue": "2m0SYXil8XDHWiFCvX2aP6L0erke0ZqRmfadZi5bgP4="
                 }
               },
               "reference": {
@@ -264,26 +264,26 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217158682"
+                  "stringValue": "1798235375638"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992919",
+      "checkpoint": "422071903",
       "timestamp": {
-        "seconds": "1798217158",
-        "nanos": 682000000
+        "seconds": "1798235375",
+        "nanos": 773000000
       },
       "error": null
     }
   ],
-  "observedAt": "2026-12-25T16:46:05.761Z"
+  "observedAt": "2026-12-25T21:49:43.507Z"
 }

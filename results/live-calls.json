@@ -1,5 +1,5 @@
 {
-  "observedAt": "2026-12-25T16:44:32.637Z",
+  "observedAt": "2026-12-25T21:48:29.141Z",
   "source": "live-refresh-tatum",
   "provenance": "LIVE",
   "selection": "Tatum Polymarket sports markets closing 1-7 days; no forced correction",
@@ -7,7 +7,7 @@
   "calls": [
     {
       "pairId": "polymarket:0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
-      "ts": "2026-12-25T16:43:52.172Z",
+      "ts": "2026-12-25T21:47:47.047Z",
       "venue": "polymarket",
       "marketId": "0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
       "rawPrice": 0,
@@ -21,23 +21,23 @@
       "liquidity": 0,
       "volume": 943624.0453060002,
       "confidence": 0.1,
-      "digest": "82b79d6a71d70738b91cfd43477b9577bb582da345659ad8f686376bbe6cf9c3",
+      "digest": "3be4114e28cefdd2589aa9a6cd7d3d401308a9920177a6238dd808669f3059fb",
       "commitmentStatus": "testnet-committed",
-      "commitmentTxDigest": "5EKiQSkmsAqX7zcHhWMTUcG9TM55US5W8w85m62ivamz",
+      "commitmentTxDigest": "GqiRLDa81eivnj1vD9v12xfUTWtG1Amd8Cc9s4wGYH1R",
       "marketUrl": "https://polymarket.com/event/wta-sabalen-muchova-2026-11-09",
       "venueUrl": "https://polymarket.com/event/wta-sabalen-muchova-2026-11-09",
       "tatum": {
         "marketEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
         "priceEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815/price",
-        "snapshotTimestamp": "2026-12-25T16:43:52.172Z",
+        "snapshotTimestamp": "2026-12-25T21:47:47.047Z",
         "rawPrice": 0
       },
-      "blobId": "0oK5Mqr6PXMuDdFhQ-hnxAaQZMVYtdFevDzVPeH7SuI",
+      "blobId": "7BNzdW9_4AX-3ENamcrlDBG8V1V-8TJbeE5SBCm7C04",
       "commitmentPackageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
-      "ts": "2026-12-25T16:43:56.039Z",
+      "ts": "2026-12-25T21:47:50.440Z",
       "venue": "polymarket",
       "marketId": "0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
       "rawPrice": 0,
@@ -51,23 +51,23 @@
       "liquidity": 0,
       "volume": 292988.623314,
       "confidence": 0.1,
-      "digest": "fa6e099a543bca105da31345edd6436cfc2db08d2bc28fb3f13377e27be3a48b",
+      "digest": "f608ecd9693d90d1b3c92a5281dc81e5066e4ae9185d09a883a1956f69d42960",
       "commitmentStatus": "testnet-committed",
-      "commitmentTxDigest": "FNvCNSg3EaSkUrZPcvbZb3q6HBVysNNy9fj83pA39Ewz",
+      "commitmentTxDigest": "6hsp7x6QwxqgqdRUhyaWGQifabzMB1bzvAh9zEj2BGSf",
       "marketUrl": "https://polymarket.com/event/atp-harris-broady-2026-11-08",
       "venueUrl": "https://polymarket.com/event/atp-harris-broady-2026-11-08",
       "tatum": {
         "marketEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
         "priceEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87/price",
-        "snapshotTimestamp": "2026-12-25T16:43:56.039Z",
+        "snapshotTimestamp": "2026-12-25T21:47:50.440Z",
         "rawPrice": 0
       },
-      "blobId": "XrLy4mbztF9sXExNBw3FpuF54sIKV3rO866UDrVeVYE",
+      "blobId": "eXu50Sy2wRd5s9YcqryfZa0VvfMOZaTEtLduq4M8sWo",
       "commitmentPackageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
-      "ts": "2026-12-25T16:43:58.000Z",
+      "ts": "2026-12-25T21:47:52.522Z",
       "venue": "polymarket",
       "marketId": "0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
       "rawPrice": 0,
@@ -81,23 +81,23 @@
       "liquidity": 0,
       "volume": 453761.4425,
       "confidence": 0.1,
-      "digest": "06c5a45ba1a175c7fe72a9a1bc2e1e89a84eae305c0679189666d29d80af3a08",
+      "digest": "a31e5280fc904338b37560dfa3cf9b25c1770cea9a964c046af0fd9ac26d53a9",
       "commitmentStatus": "testnet-committed",
-      "commitmentTxDigest": "4PjqHTpj1ymr78vVJM4YpQXRRtg9a5fjAHPT1yBTUSHo",
+      "commitmentTxDigest": "4tegryKGVDWp5R8CcEz7TySbwj2rt3aCcouP4yxtVeAw",
       "marketUrl": "https://polymarket.com/event/atp-kjaer-gueymar-2026-11-09",
       "venueUrl": "https://polymarket.com/event/atp-kjaer-gueymar-2026-11-09",
       "tatum": {
         "marketEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
         "priceEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c/price",
-        "snapshotTimestamp": "2026-12-25T16:43:58.000Z",
+        "snapshotTimestamp": "2026-12-25T21:47:52.522Z",
         "rawPrice": 0
       },
-      "blobId": "HPO46m7PihbLojhjvhhacHmOFhhN-PnMCOYtZalFhOE",
+      "blobId": "b39fa5iE33ZAVp9Fh92ez3OUtmHPCiMJYlTojvocTHM",
       "commitmentPackageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
-      "ts": "2026-12-25T16:43:59.721Z",
+      "ts": "2026-12-25T21:47:54.223Z",
       "venue": "polymarket",
       "marketId": "0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
       "rawPrice": 0,
@@ -111,23 +111,23 @@
       "liquidity": 0,
       "volume": 1949145.9797200002,
       "confidence": 0.1,
-      "digest": "67f6f36fccad9396d09fc00ae0692b9b843cae02fc99b2866594e36acd9bc114",
+      "digest": "affe37e1e201415f78bb5c270233cec57f4e64a3d7a4c5d183d2b6652a357983",
       "commitmentStatus": "testnet-committed",
-      "commitmentTxDigest": "ChhJN9UkJP1P1k7k9xeH7dEHq8gdY5P7t5NfYz3ywPNy",
+      "commitmentTxDigest": "7ZbZ1kKkXTxnBpngKPLvgU15tWjrznUNnhxbhwYUThue",
       "marketUrl": "https://polymarket.com/event/ufc-ama1-kay4-2026-11-14",
       "venueUrl": "https://polymarket.com/event/ufc-ama1-kay4-2026-11-14",
       "tatum": {
         "marketEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
         "priceEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380/price",
-        "snapshotTimestamp": "2026-12-25T16:43:59.721Z",
+        "snapshotTimestamp": "2026-12-25T21:47:54.223Z",
         "rawPrice": 0
       },
-      "blobId": "WyxNxLEqsjUvlafqrbeKqLFUZcL9I7mfWgWxrc0mqgc",
+      "blobId": "sH82m6ao5oMM1zMF-QfHbv6LQ0W91TMwprvSFPuWXfw",
       "commitmentPackageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
-      "ts": "2026-12-25T16:44:01.429Z",
+      "ts": "2026-12-25T21:47:55.729Z",
       "venue": "polymarket",
       "marketId": "0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
       "rawPrice": 0,
@@ -141,23 +141,23 @@
       "liquidity": 0,
       "volume": 9751737.657525,
       "confidence": 0.1,
-      "digest": "7896fde34892fd2b702076cfef7131d57370009eca0c02ee0ad474508a920b4a",
+      "digest": "513663c0c35129c6d7ce4ca5aa729582e3267de2adde54d078dfde958810c200",
       "commitmentStatus": "testnet-committed",
-      "commitmentTxDigest": "DJRzeRQQuHW2RWhoMvCnZVZf2w7Xox4DEbdSuUm1rDPZ",
+      "commitmentTxDigest": "856oF3RxcCPnuChbzGuzZAQBNSHHnzxGoixsnFL7Hpkx",
       "marketUrl": "https://polymarket.com/event/lol-blg-gen-2026-11-14",
       "venueUrl": "https://polymarket.com/event/lol-blg-gen-2026-11-14",
       "tatum": {
         "marketEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
         "priceEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45/price",
-        "snapshotTimestamp": "2026-12-25T16:44:01.429Z",
+        "snapshotTimestamp": "2026-12-25T21:47:55.729Z",
         "rawPrice": 0
       },
-      "blobId": "FP768UTcb-o3fCVwowerwuY0p7b15hTUxiyOp89HXwc",
+      "blobId": "fSdEI1HKD3hrlgdUIU1Ipi5BzoKzDWJqUTDgE1zlkcM",
       "commitmentPackageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
-      "ts": "2026-12-25T16:44:03.176Z",
+      "ts": "2026-12-25T21:47:57.300Z",
       "venue": "polymarket",
       "marketId": "0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
       "rawPrice": 0,
@@ -171,56 +171,56 @@
       "liquidity": 0,
       "volume": 5374223.753044,
       "confidence": 0.1,
-      "digest": "af48b270323758105d46da0efa6fa3b54f92a7d4ba13202e45e8de7811e92b6f",
+      "digest": "da6d126178a5f170c75a2142bd7d9a3fa2f47ab91ed19a9199f69d662e5b80fe",
       "commitmentStatus": "testnet-committed",
-      "commitmentTxDigest": "CrTSMDUzGx2N36u2suL7fi9RptfGcS2QcJWAhBAKREgh",
+      "commitmentTxDigest": "9VsU58RKqmNK64GdDRVsJ881UEymhuwdPdbdwkap9ZJA",
       "marketUrl": "https://polymarket.com/event/lol-blg-gen-2026-11-14",
       "venueUrl": "https://polymarket.com/event/lol-blg-gen-2026-11-14",
       "tatum": {
         "marketEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
         "priceEndpoint": "https://api.tatum.io/v4/data/prediction/markets/0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959/price",
-        "snapshotTimestamp": "2026-12-25T16:44:03.176Z",
+        "snapshotTimestamp": "2026-12-25T21:47:57.300Z",
         "rawPrice": 0
       },
-      "blobId": "f7Deg77Snswg4zZKiohpUhRzSyYmslpzA9Lfw3St5Tg",
+      "blobId": "y9WL8VfaYEL-bLRvlQlYvO7OI4qt4WpHhuE5CylktJA",
       "commitmentPackageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     }
   ],
   "memoryWrite": {
     "results": [
       {
-        "id": "3cc5a077-1e57-46f2-ad75-b73d470722ce",
-        "blob_id": "0oK5Mqr6PXMuDdFhQ-hnxAaQZMVYtdFevDzVPeH7SuI",
+        "id": "67869f79-5d38-471e-ae5b-0e04eb6b8d82",
+        "blob_id": "7BNzdW9_4AX-3ENamcrlDBG8V1V-8TJbeE5SBCm7C04",
         "status": "done",
         "namespace": "vo-live"
       },
       {
-        "id": "ff85565f-f9f0-49ae-a0fd-d10d2c589f22",
-        "blob_id": "XrLy4mbztF9sXExNBw3FpuF54sIKV3rO866UDrVeVYE",
+        "id": "a281b3a5-e980-411d-82e1-fc8f2f6852f9",
+        "blob_id": "eXu50Sy2wRd5s9YcqryfZa0VvfMOZaTEtLduq4M8sWo",
         "status": "done",
         "namespace": "vo-live"
       },
       {
-        "id": "4c0575dc-eef6-49c4-8f99-e6a62a5227c9",
-        "blob_id": "HPO46m7PihbLojhjvhhacHmOFhhN-PnMCOYtZalFhOE",
+        "id": "9b17b886-9938-4341-9e3d-892314b25e8c",
+        "blob_id": "b39fa5iE33ZAVp9Fh92ez3OUtmHPCiMJYlTojvocTHM",
         "status": "done",
         "namespace": "vo-live"
       },
       {
-        "id": "5cd3dd86-c43a-4bcd-a203-e080eb8c6076",
-        "blob_id": "WyxNxLEqsjUvlafqrbeKqLFUZcL9I7mfWgWxrc0mqgc",
+        "id": "da9a04ed-33e2-4aba-a16c-cf75d3c7bf9f",
+        "blob_id": "sH82m6ao5oMM1zMF-QfHbv6LQ0W91TMwprvSFPuWXfw",
         "status": "done",
         "namespace": "vo-live"
       },
       {
-        "id": "f7511083-c651-4c76-a5a2-51c34dc75d9a",
-        "blob_id": "FP768UTcb-o3fCVwowerwuY0p7b15hTUxiyOp89HXwc",
+        "id": "bd7ab369-56e7-4c9e-9932-0651c76d73b8",
+        "blob_id": "fSdEI1HKD3hrlgdUIU1Ipi5BzoKzDWJqUTDgE1zlkcM",
         "status": "done",
         "namespace": "vo-live"
       },
       {
-        "id": "e68c06f0-e774-4915-a687-814fd10931f0",
-        "blob_id": "f7Deg77Snswg4zZKiohpUhRzSyYmslpzA9Lfw3St5Tg",
+        "id": "1fd05203-7480-44af-b1af-858c9e256446",
+        "blob_id": "y9WL8VfaYEL-bLRvlQlYvO7OI4qt4WpHhuE5CylktJA",
         "status": "done",
         "namespace": "vo-live"
       }
@@ -260,40 +260,40 @@
   "testnetCommitments": [
     {
       "pairId": "polymarket:0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
-      "txDigest": "5EKiQSkmsAqX7zcHhWMTUcG9TM55US5W8w85m62ivamz",
+      "txDigest": "GqiRLDa81eivnj1vD9v12xfUTWtG1Amd8Cc9s4wGYH1R",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
-      "txDigest": "FNvCNSg3EaSkUrZPcvbZb3q6HBVysNNy9fj83pA39Ewz",
+      "txDigest": "6hsp7x6QwxqgqdRUhyaWGQifabzMB1bzvAh9zEj2BGSf",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
-      "txDigest": "4PjqHTpj1ymr78vVJM4YpQXRRtg9a5fjAHPT1yBTUSHo",
+      "txDigest": "4tegryKGVDWp5R8CcEz7TySbwj2rt3aCcouP4yxtVeAw",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
-      "txDigest": "ChhJN9UkJP1P1k7k9xeH7dEHq8gdY5P7t5NfYz3ywPNy",
+      "txDigest": "7ZbZ1kKkXTxnBpngKPLvgU15tWjrznUNnhxbhwYUThue",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
-      "txDigest": "DJRzeRQQuHW2RWhoMvCnZVZf2w7Xox4DEbdSuUm1rDPZ",
+      "txDigest": "856oF3RxcCPnuChbzGuzZAQBNSHHnzxGoixsnFL7Hpkx",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
-      "txDigest": "CrTSMDUzGx2N36u2suL7fi9RptfGcS2QcJWAhBAKREgh",
+      "txDigest": "9VsU58RKqmNK64GdDRVsJ881UEymhuwdPdbdwkap9ZJA",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     }
   ],
-  "updatedAt": "2026-12-25T16:46:05.761Z",
+  "updatedAt": "2026-12-25T21:49:43.507Z",
   "tatumTestnetVerification": [
     {
       "pairId": "polymarket:0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
-      "txDigest": "5EKiQSkmsAqX7zcHhWMTUcG9TM55US5W8w85m62ivamz",
+      "txDigest": "GqiRLDa81eivnj1vD9v12xfUTWtG1Amd8Cc9s4wGYH1R",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -303,6 +303,18 @@
           "oneofKind": "structValue",
           "structValue": {
             "fields": {
+              "ts_ms": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "1798235369279"
+                }
+              },
+              "digest": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "O+QRTijO/dJYmqmmzX09QBMIqZIBd6YjjdgIZp8wWfs="
+                }
+              },
               "reference": {
                 "kind": {
                   "oneofKind": "stringValue",
@@ -312,35 +324,23 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
-                }
-              },
-              "ts_ms": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "1798217153830"
-                }
-              },
-              "digest": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "gredanHXBzi5HP1DR3uVd7tYLaNFZZrY9oY3a75s+cM="
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992899",
+      "checkpoint": "422071876",
       "timestamp": {
-        "seconds": "1798217153",
-        "nanos": 830000000
+        "seconds": "1798235369",
+        "nanos": 279000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
-      "txDigest": "FNvCNSg3EaSkUrZPcvbZb3q6HBVysNNy9fj83pA39Ewz",
+      "txDigest": "6hsp7x6QwxqgqdRUhyaWGQifabzMB1bzvAh9zEj2BGSf",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -350,10 +350,16 @@
           "oneofKind": "structValue",
           "structValue": {
             "fields": {
+              "ts_ms": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "1798235370416"
+                }
+              },
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "+m4JmlQ7yhBdoxNF7dZDbPwtsI0rwo+z8TN34nvjpIs="
+                  "stringValue": "9gjs2Wk9kNGzySpSgdyB5QZuSukYXQmog6GVb2nUKWA="
                 }
               },
               "reference": {
@@ -365,29 +371,23 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
-                }
-              },
-              "ts_ms": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "1798217154663"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992903",
+      "checkpoint": "422071881",
       "timestamp": {
-        "seconds": "1798217154",
-        "nanos": 855000000
+        "seconds": "1798235370",
+        "nanos": 416000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
-      "txDigest": "4PjqHTpj1ymr78vVJM4YpQXRRtg9a5fjAHPT1yBTUSHo",
+      "txDigest": "4tegryKGVDWp5R8CcEz7TySbwj2rt3aCcouP4yxtVeAw",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -400,7 +400,7 @@
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "BsWkW6Ghdcf+cqmhvC4eiahOrjBcBnkYlmbSnYCvOgg="
+                  "stringValue": "ox5SgPyQQzizdWDfo8+bJcF3DOqalkwEavD9msJtU6k="
                 }
               },
               "reference": {
@@ -412,29 +412,29 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217155713"
+                  "stringValue": "1798235371538"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992907",
+      "checkpoint": "422071886",
       "timestamp": {
-        "seconds": "1798217155",
-        "nanos": 785000000
+        "seconds": "1798235371",
+        "nanos": 608000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
-      "txDigest": "ChhJN9UkJP1P1k7k9xeH7dEHq8gdY5P7t5NfYz3ywPNy",
+      "txDigest": "7ZbZ1kKkXTxnBpngKPLvgU15tWjrznUNnhxbhwYUThue",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -444,12 +444,6 @@
           "oneofKind": "structValue",
           "structValue": {
             "fields": {
-              "digest": {
-                "kind": {
-                  "oneofKind": "stringValue",
-                  "stringValue": "Z/bzb8ytk5bQn8AK4Gkrm4Q8rgL8mbKGZZTjas2bwRQ="
-                }
-              },
               "reference": {
                 "kind": {
                   "oneofKind": "stringValue",
@@ -459,29 +453,35 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217156568"
+                  "stringValue": "1798235372912"
+                }
+              },
+              "digest": {
+                "kind": {
+                  "oneofKind": "stringValue",
+                  "stringValue": "r/434eIBQV94u1wnAjPOxX9OZKPXpMXRg9K2ZSo1eYM="
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992911",
+      "checkpoint": "422071893",
       "timestamp": {
-        "seconds": "1798217156",
-        "nanos": 775000000
+        "seconds": "1798235373",
+        "nanos": 109000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
-      "txDigest": "DJRzeRQQuHW2RWhoMvCnZVZf2w7Xox4DEbdSuUm1rDPZ",
+      "txDigest": "856oF3RxcCPnuChbzGuzZAQBNSHHnzxGoixsnFL7Hpkx",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -494,7 +494,7 @@
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "eJb940iS/StwIHbP73Ex1XNwAJ7KDALuCtR0UIqSC0o="
+                  "stringValue": "UTZjwMNRKcbXzkylqnKVguMmfeKt3lTQeN/elYgQwgA="
                 }
               },
               "reference": {
@@ -506,29 +506,29 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217157574"
+                  "stringValue": "1798235374474"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992915",
+      "checkpoint": "422071898",
       "timestamp": {
-        "seconds": "1798217157",
-        "nanos": 765000000
+        "seconds": "1798235374",
+        "nanos": 474000000
       },
       "error": null
     },
     {
       "pairId": "polymarket:0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
-      "txDigest": "CrTSMDUzGx2N36u2suL7fi9RptfGcS2QcJWAhBAKREgh",
+      "txDigest": "9VsU58RKqmNK64GdDRVsJ881UEymhuwdPdbdwkap9ZJA",
       "verified": true,
       "digestFoundInEvents": true,
       "referenceFoundInEvents": true,
@@ -541,7 +541,7 @@
               "digest": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "r0iycDI3WBBdRtoO+m+jtU+Sp9S6EyAuRejeeBHpK28="
+                  "stringValue": "2m0SYXil8XDHWiFCvX2aP6L0erke0ZqRmfadZi5bgP4="
                 }
               },
               "reference": {
@@ -553,23 +553,23 @@
               "sender": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "0x3fe7a240e0ca57f06068156d613f2beb064220c0b7ca0be35277a949cfde4b1b"
+                  "stringValue": "0x61664df63afdf00b1493d92c108c528c92cceacec176d027ab9187d83fa60e65"
                 }
               },
               "ts_ms": {
                 "kind": {
                   "oneofKind": "stringValue",
-                  "stringValue": "1798217158682"
+                  "stringValue": "1798235375638"
                 }
               }
             }
           }
         }
       },
-      "checkpoint": "421992919",
+      "checkpoint": "422071903",
       "timestamp": {
-        "seconds": "1798217158",
-        "nanos": 682000000
+        "seconds": "1798235375",
+        "nanos": 773000000
       },
       "error": null
     }
