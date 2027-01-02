@@ -3,34 +3,34 @@
   "commitments": [
     {
       "pairId": "polymarket:0x1632539feac2c2879becdd9c82cbf6fe2a9d1a543081bcc4fc6095f3f5195815",
-      "txDigest": "2hR4pzaEdpBxDBnSiNDu5K1a6Dx9wN3shtPFSiFuUHGt",
+      "txDigest": "8qCPDumbnnewiKMz6oh3c3RBZNs7AL3ENHPE1Yku2Q7m",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xcb86b71e7ee2e62f8ecf5da5c8bd5f52d896970270abf420294a0ce0413cbf87",
-      "txDigest": "CcwkZTfqAnKhvv4iEv8tu8WyYc7fiMNjvxEev2rhGUUF",
+      "txDigest": "5HewzaQFprjoaCbY6UiotwC4pwnK13zMschJ81TSt2YH",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xa0e794b19ec1dda98d7fc518ec033233e25817b17e06f2a8fa4def146c15e15c",
-      "txDigest": "8o9YnsS1UzdukKqiGJjEcpta8Z9BfGbGn3ZRXuMKx3Wr",
+      "txDigest": "EF7WDFRuDPbg4W9LDFEvL9zGaaFgqWGafsGmDPHpWF6X",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0xbddb7c7946f22cd2c0fd059473c4cd0b3458e901bfa581afccdae0058ae25380",
-      "txDigest": "BcVvqtRRcDWh5eLYDFFKiU3V4WqdNFNXmT8t15dBF7eX",
+      "txDigest": "DQpRMbLa6Zg8CgmQPcGM32a6orvkWPzQQCL4rDqzRtUo",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0x41f94101d57bf028eff62f2cc3714adb79722553dc59c1676071459c0b009e45",
-      "txDigest": "3XjjE8zmiZjYockFbC6NgADbBkaDPjsqAmnj5Jnjinuc",
+      "txDigest": "9jddPxEHKvifB7USQwQwPHSgYyfPcccVVetFtVsioT4w",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     },
     {
       "pairId": "polymarket:0x134e5143254278e5df6f0ffcf9502845fa935923b86c56fd627508552240a959",
-      "txDigest": "C1nGp249johA39jCkHRDU4TB3wuHvyAmBfgdJe7GwwFY",
+      "txDigest": "FyT3iAWVgF82wwyz52byvuexktGi5XqcvyWEWta1W81C",
       "packageId": "0xf12f3c22e31b83596b7db1a0641aff0a2bc033e10cc9bd1c435c850c11501363"
     }
   ],
-  "observedAt": "2027-01-01T23:57:37.937Z"
+  "observedAt": "2027-01-02T04:50:16.352Z"
 }
